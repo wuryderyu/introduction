@@ -1,0 +1,28 @@
+body {
+  background-color: white;
+  color: black;
+  text-align: left;
+}
+
+header {
+  background-color: #ffb700;
+  color: white;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+input {
+  font-size: 16px;
+}
+
+button {
+  font-size: 16px;
+  cursor: pointer;
+}
+
+footer {
+  color: #555;
+}
